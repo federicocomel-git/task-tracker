@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Tracker</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+    <body>
+        <div class="container">
+            <header>
+                <h1>Ops &amp; Request Tracker</h1>
+                <p>Track office supplies, hardware request and internal maintenance</p>
+            </header>
+
+        <!--Real-time Status Counters-->
+        <section class="stats">
+            <div class="stat-card open">
+                <span class="stat-label">Open</span>
+                <strong class="count-progress">0</strong>
+            </div>
+            <div class="stat-card done">
+                <span class="stat.label">Resolved</span>
+                <strong class="count-done">0</strong>
+            </div>
+        </section>
+
+        <!--New Request Form-->
+        <section class="form-box">
+            <input id="title-input" type="text" placrholder="Describe Request" />
+            <div class="form-row">
+                <select id="category-select">
+                    <option value="Supplies">Supplies</option>
+                    <option value="Hardware">Hardware</option>
+                    <option value="Maintenance">Maintenance</option>
+                </select>
+                <select id="priority-select">
+                    <option value="Low">Low Priority</option>
+                    <option value="Medium">Medium Priority</option>
+                    <option value="High">High Priority</option>
+                </select>
+                <button id="add-btn" type="button">Add Request</button>
+            </div>
+        </section>
+
+        <!--Search and Status Filter-->
+        <section class="controls">
+            <input id="search-input" type="text" placeholder="Search Request..." />
+            <div class="filter-group" id="filter-buttons">
+                <button type="button" class="filter-btn active" data-filter="all">All</button>
+                <button type="button" class="filter-btn" data-filter="open">Open</button>
+                <button type="button" class="filter-btn" data-filter="progress">In Progress</button>
+                <button type="button" class="filter-btn" data-filter="done">Resolved</button>
+            </div>
+        </section>
+
+        <!--Request List-->
+        <ul id="request-list"></ul>
+        </div>
+
+        <script src="app.js"></script>
+    </body>
+</html>
